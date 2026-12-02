@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:40:12Z",
+  "updated_at": "2026-12-02T09:47:16Z",
   "scraped_count": 4,
   "fallback_count": 3,
   "region": "quebec",
@@ -9,13 +9,13 @@
       "plan": "500 Mbps",
       "speed_down": 500,
       "speed_up": 0,
-      "price": 100.0,
+      "price": 150.0,
       "type": "Fibre",
       "note": "",
       "promo": false,
       "promo_note": "",
       "url": "https://www.bell.ca/Bell_Internet/Internet_access",
-      "scraped_ok": false
+      "scraped_ok": true
     },
     {
       "provider": "VMedia",
@@ -80,7 +80,7 @@
       "promo": false,
       "promo_note": "",
       "url": "https://www.videotron.com/en/internet",
-      "scraped_ok": true
+      "scraped_ok": false
     },
     {
       "provider": "Start.ca",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:40:12Z",
+  "updated_at": "2026-12-02T09:47:16Z",
   "scraped_count": 6,
   "fallback_count": 2,
   "region": "quebec",
@@ -25,7 +25,7 @@
     {
       "provider": "Koodo",
       "data_gb": 60,
-      "price": 45.0,
+      "price": 40.0,
       "network": "Telus",
       "plan_name": "60 Go",
       "url": "https://www.koodomobile.com/en/shop/mobility/bring-your-own-phone",
