@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T09:47:16Z",
-  "scraped_count": 6,
-  "fallback_count": 2,
+  "updated_at": "2026-12-03T14:10:33Z",
+  "scraped_count": 4,
+  "fallback_count": 4,
   "region": "quebec",
   "plans": [
     {
@@ -29,7 +29,7 @@
       "network": "Telus",
       "plan_name": "60 Go",
       "url": "https://www.koodomobile.com/en/shop/mobility/bring-your-own-phone",
-      "scraped_ok": true
+      "scraped_ok": false
     },
     {
       "provider": "Lucky Mobile",
@@ -56,7 +56,7 @@
       "network": "Vidéotron",
       "plan_name": "15 Go",
       "url": "https://fizz.ca/en/mobile",
-      "scraped_ok": true
+      "scraped_ok": false
     },
     {
       "provider": "Chatr",
