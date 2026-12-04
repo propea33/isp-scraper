@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T14:10:33Z",
-  "scraped_count": 3,
-  "fallback_count": 4,
+  "updated_at": "2026-12-04T20:05:30Z",
+  "scraped_count": 4,
+  "fallback_count": 3,
   "region": "quebec",
   "plans": [
     {
@@ -54,7 +54,7 @@
       "promo": false,
       "promo_note": "",
       "url": "https://fizz.ca/en/internet",
-      "scraped_ok": false
+      "scraped_ok": true
     },
     {
       "provider": "EBOX",
