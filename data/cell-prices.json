@@ -1,18 +1,9 @@
 {
-  "updated_at": "2026-12-25T18:05:40Z",
-  "scraped_count": 6,
-  "fallback_count": 2,
+  "updated_at": "2026-12-26T17:08:40Z",
+  "scraped_count": 7,
+  "fallback_count": 1,
   "region": "quebec",
   "plans": [
-    {
-      "provider": "Vidéotron",
-      "data_gb": 200,
-      "price": 100.0,
-      "network": "Vidéotron",
-      "plan_name": "200 Go",
-      "url": "https://www.videotron.com/en/mobile/cell-phone-plans",
-      "scraped_ok": false
-    },
     {
       "provider": "Public Mobile",
       "data_gb": 15,
@@ -29,6 +20,15 @@
       "network": "Telus",
       "plan_name": "60 Go",
       "url": "https://www.koodomobile.com/en/shop/mobility/bring-your-own-phone",
+      "scraped_ok": true
+    },
+    {
+      "provider": "Vidéotron",
+      "data_gb": 100,
+      "price": 35.0,
+      "network": "Vidéotron",
+      "plan_name": "100 Go",
+      "url": "https://www.videotron.com/en/mobile/cell-phone-plans",
       "scraped_ok": true
     },
     {
